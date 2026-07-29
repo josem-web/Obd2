@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoConnect OBD-II</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <header>
+      <h1>OBD-II Dashboard</h1>
+      <div id="statusBadge" class="status-badge">● Desconectado</div>
+    </header>
+
+    <button id="btnConnect" class="btn-connect">Conectar Bluetooth</button>
+
+    <main class="dashboard-grid">
+      <div class="card">
+        <span class="card-title">RPM Engine</span>
+        <span id="rpmVal" class="card-value">0</span>
+        <span class="card-unit">RPM</span>
+      </div>
+
+      <div class="card">
+        <span class="card-title">Velocidade</span>
+        <span id="speedVal" class="card-value">0</span>
+        <span class="card-unit">km/h</span>
+      </div>
+
+      <div class="card">
+        <span class="card-title">Temp. Motor</span>
+        <span id="tempVal" class="card-value">0</span>
+        <span class="card-unit">°C</span>
+      </div>
+
+      <div class="card">
+        <span class="card-title">Carga Engine</span>
+        <span id="loadVal" class="card-value">0</span>
+        <span class="card-unit">%</span>
+      </div>
+    </main>
+
+    <div id="consoleLog" class="console-container">
+      > Aguardando conexão...
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
